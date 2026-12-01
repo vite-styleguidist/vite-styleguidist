@@ -56,7 +56,7 @@
     "estree-walker": "^3.0.3",
     "fastest-levenshtein": "^1.0.16",
     "github-slugger": "^2.0.0",
-    "glob": "^13.0.6",
+    "glob": "^15.0.0",
     "glogg": "^2.2.0",
     "hash-sum": "^2.0.0",
     "jss": "^10.10.0",
